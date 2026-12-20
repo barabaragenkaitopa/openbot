@@ -2365,7 +2365,7 @@ const WEREPOST: MarketplacePluginDetail = {
     "Use WeRepost to schedule a video or photo on several social networks at once. Connect with a WeRepost API key to see your accounts, check delivery on each network and cancel scheduled posts. You can publish to TikTok, Instagram, YouTube, Facebook, LinkedIn and other networks. Review the caption and accounts before you approve a post. It can go live immediately.",
   category: "automation",
   creatorName: "WeRepost",
-  iconUrl: "https://werepost.io/icons/werepost-icon-192.png",
+  iconUrl: "https://werepost.ai/icons/werepost-icon-192.png",
   version: "1.0.0",
   prompts: [
     { id: "prompt-accounts", text: "Which social accounts are connected to WeRepost?" },
@@ -2381,11 +2381,11 @@ const WEREPOST: MarketplacePluginDetail = {
       name: "WeRepost",
       description:
         "Upload media, schedule or publish posts, check delivery and cancel scheduled posts with a WeRepost API key.",
-      iconUrl: "https://werepost.io/icons/werepost-icon-192.png",
+      iconUrl: "https://werepost.ai/icons/werepost-icon-192.png",
       server: {
         name: "werepost",
         transport: "http",
-        url: "https://werepost.io/mcp",
+        url: "https://werepost.ai/mcp",
         auth: [
           {
             id: "werepost-key",
@@ -2400,16 +2400,16 @@ const WEREPOST: MarketplacePluginDetail = {
                 hint: "In WeRepost, switch to Dev, open API Keys and select + Create key. Paste only the key here.",
               },
             ],
-            docsUrl: "https://werepost.io/agents",
+            docsUrl: "https://werepost.ai/agents",
             docsLabel: "Get a key",
           },
         ],
       },
     },
   ],
-  websiteUrl: "https://werepost.io/agents",
-  privacyPolicyUrl: "https://werepost.io/privacy-policy",
-  termsUrl: "https://werepost.io/terms-of-service",
+  websiteUrl: "https://werepost.ai/agents",
+  privacyPolicyUrl: "https://werepost.ai/privacy-policy",
+  termsUrl: "https://werepost.ai/terms-of-service",
   skills: [],
   installs: 0,
   featured: false,

@@ -2020,9 +2020,9 @@ export const MOBILE_PLUGINS: readonly MobilePlugin[] = [
         text: "Help me plan a video for TikTok and Instagram. Show me the caption and posting time before you schedule it.",
       },
     ],
-    websiteUrl: "https://werepost.io/agents",
-    privacyPolicyUrl: "https://werepost.io/privacy-policy",
-    termsUrl: "https://werepost.io/terms-of-service",
+    websiteUrl: "https://werepost.ai/agents",
+    privacyPolicyUrl: "https://werepost.ai/privacy-policy",
+    termsUrl: "https://werepost.ai/terms-of-service",
     featured: false,
     apps: [
       {
@@ -2033,7 +2033,7 @@ export const MOBILE_PLUGINS: readonly MobilePlugin[] = [
         server: {
           name: "werepost",
           transport: "http",
-          url: "https://werepost.io/mcp",
+          url: "https://werepost.ai/mcp",
           auth: [
             {
               id: "werepost-key",
@@ -2048,7 +2048,7 @@ export const MOBILE_PLUGINS: readonly MobilePlugin[] = [
                   hint: "In WeRepost, switch to Dev, open API Keys and select + Create key. Paste only the key here.",
                 },
               ],
-              docsUrl: "https://werepost.io/agents",
+              docsUrl: "https://werepost.ai/agents",
               docsLabel: "Get a key",
             },
           ],
